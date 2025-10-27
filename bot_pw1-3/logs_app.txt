@@ -1,0 +1,830 @@
+[2025-10-23 08:58:03] [DEBUG] Região usada: X=850, Y=100, W=190, H=20
+[2025-10-23 08:58:03] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug\debug_branco.png
+[2025-10-23 08:58:05] [OCR] Texto detectado: 've'
+[2025-10-23 08:58:05] [INFO] MOB '' ENCONTRADO!
+[2025-10-23 08:58:26] [DEBUG] Região usada: X=850, Y=100, W=190, H=20
+[2025-10-23 08:58:26] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug\debug_branco.png
+[2025-10-23 08:58:26] [OCR] Texto detectado: 've'
+[2025-10-23 08:58:26] [INFO] MOB '' ENCONTRADO!
+[2025-10-23 09:11:46] [DEBUG] Região usada: X=850, Y=100, W=190, H=20
+[2025-10-23 09:11:46] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:11:46] [OCR] Texto detectado: 've'
+[2025-10-23 09:11:46] [INFO] MOB '' ENCONTRADO!
+[2025-10-23 09:12:25] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-23 09:12:26] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:12:27] [OCR] Texto detectado: '(35] Donzeta Aranha Mortal ~'
+[2025-10-23 09:12:27] [INFO] MOB '' ENCONTRADO!
+[2025-10-23 09:13:18] [SYSTEM] Iniciando bot...
+[2025-10-23 09:13:28] [INFO] Buffar (8)
+[2025-10-23 09:13:34] Rodada 1 - Procurando mob...
+[2025-10-23 09:13:35] [OCR] Pergunta detectada: 'Gea
+Lellouch:VAGA WR/WB VALE 71+
+nBeto:VENDO ANIQUILADOR 2
+[Esséncia do Crepisculo]
+
+(Gtosat) Jundia: V> machado com insanidade lv 77
+PM Oferta [Machado do Tomado]'
+[2025-10-23 09:13:35] [INFO] AntiBot Não detectado!
+[2025-10-23 09:13:35] [antBot] '-1'
+[2025-10-23 09:13:35] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-23 09:13:35] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:13:36] [OCR] Texto detectado: '[35] Soldado Formiga Assassing'
+[2025-10-23 09:13:36] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:13:36] [OCR] Texto detectado: ''
+[2025-10-23 09:13:36] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:13:36] [OCR] Texto detectado: ''
+[2025-10-23 09:13:36] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:13:37] [INFO] Procurando mob (TAB)
+[2025-10-23 09:13:37] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-23 09:13:40] [OCR] Pergunta detectada: ') nBeto:VENDO ANIQUILADOR 2
+[Esséncia do Crepisculo]
+
+(Glosat) Jundia: V> machado com insanidade lv 77
+PM Oferta [%Machado do Tomado}
+
+(Gtosat) JockerOmot_; COMPRO ANEL 7X -6
+INVOCAGAO CHAMA I!'
+[2025-10-23 09:13:40] [INFO] AntiBot Não detectado!
+[2025-10-23 09:13:40] [antBot] '-1'
+[2025-10-23 09:13:40] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-23 09:13:40] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:13:40] [OCR] Texto detectado: '(35] Donzeta Aranha Mortal ~'
+[2025-10-23 09:13:40] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-23 09:13:40] [INFO] Mob com hp continuar a atacar!
+[2025-10-23 09:13:40] [INFO] Atacando mob...
+[2025-10-23 09:13:41] [INFO] Ataque disparado (1)
+[2025-10-23 09:13:47] [INFO] Ataque disparado (1)
+[2025-10-23 09:13:55] [INFO] Coletando itens (4)
+[2025-10-23 09:13:57] [INFO] Coletando itens (4)
+[2025-10-23 09:13:57] [INFO] Mob atacado com sucesso!
+[2025-10-23 09:13:57] Rodada 2 - Procurando mob...
+[2025-10-23 09:13:58] [OCR] Pergunta detectada: '[Espinho do Tenente Primordial]
+(Gtosat) Lellouch:VAGA WR/WB VALE 71+
+
+Ganhou 176 moedas'
+[2025-10-23 09:13:58] [INFO] AntiBot Não detectado!
+[2025-10-23 09:13:58] [antBot] '-1'
+[2025-10-23 09:13:58] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-23 09:13:58] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:13:58] [OCR] Texto detectado: ''
+[2025-10-23 09:13:58] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:13:58] [OCR] Texto detectado: ''
+[2025-10-23 09:13:58] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:13:59] [OCR] Texto detectado: ''
+[2025-10-23 09:13:59] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:13:59] [INFO] Procurando mob (TAB)
+[2025-10-23 09:13:59] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-23 09:14:03] [OCR] Pergunta detectada: 'Ganhou'176 moedas
+eee €m zona segura
+‘ciosat) EPBolha: VALE 6X VAGA WR WB WF
+
+Doug. V> Sa Sep Luvas de Feng Wuhen|'
+[2025-10-23 09:14:03] [INFO] AntiBot Não detectado!
+[2025-10-23 09:14:03] [antBot] '-1'
+[2025-10-23 09:14:03] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-23 09:14:03] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:14:03] [OCR] Texto detectado: '(35] Donzeta Aranha Mortal ~'
+[2025-10-23 09:14:03] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-23 09:14:03] [INFO] Mob com hp continuar a atacar!
+[2025-10-23 09:14:03] [INFO] Atacando mob...
+[2025-10-23 09:14:03] [INFO] Ataque disparado (1)
+[2025-10-23 09:23:13] [DEBUG] Região usada: X=20, Y=782, W=382, H=189
+[2025-10-23 09:23:13] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:23:14] [OCR] Texto detectado: 'INVOCACAO CHAMA !!
+st KETCHUPCTBOX:V MAT 83
+[Ago Damasco]
+ceceat JockerOmot_: COMPRO ANEL 7X 6
+INVOCAGAO CHAMA !!
+cecest Stallone:C> ANEL DO BRAHMA'
+[2025-10-23 09:23:14] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:23:14] [OCR] Texto detectado: 'INVOCAGAO CHAMA II
+
+ctosat KETCHUPCTBOX:V MAT 89
+[Aco Damasco]
+
+ctosat JockerOmot_: COMPRO ANEL 7X 6
+INVOCACAO CHAMA II
+
+ctosat Stallone:C> ANEL DO BRAHMA.'
+[2025-10-23 09:23:14] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:23:14] [OCR] Texto detectado: 'INVOCACAO CHAMA It >
+KETCHUPCTBOX:V MAT 89
+JockerOmol ; COMPRO ANEL.TX 6
+INVOCAGAO CHAMA tt
+
+Steflone:C> ANEL.DO BRAHMA'
+[2025-10-23 09:23:14] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:23:27] [DEBUG] Região usada: X=20, Y=782, W=382, H=250
+[2025-10-23 09:23:27] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:23:28] [OCR] Texto detectado: 'senest KETCHUPCTBOX:V MAT 83
+
+[Ago Damasco]
+
+st JockerOmot_: COMPRO ANEL 7X 6
+INVOCACAO CHAMA !!
+
+ceceat Stallone:C> ANEL DO BRAHMA
+
+st Petitta: ONT TA VALENDO ORVALHO DC
+IMORTAL?
+
+Geral'
+[2025-10-23 09:23:28] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:23:29] [OCR] Texto detectado: 'cuosat KETCHUPCTBOX:V MAT 89
+[Ago Damasco]
+
+c.osm JockerOmot_: COMPRO ANEL 7X -6
+INVOCACAO CHAMA II
+
+c.osm Stallone:C> ANEL DO BRAHMA
+
+ciosa Petitto:QNT TA VALENDO ORVALHO DC
+IMORTAL?
+
+x [Geral [Guzoy CA] MP LRP] | |Get'
+[2025-10-23 09:23:29] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:23:29] [OCR] Texto detectado: 'KETCHUPCTBOX:V MAT 89
+
+{Ago Damasoo]
+
+JotkerOmot ; GOMPRO ANEL TX.8 :
+INVOCAGAO CHAMA It
+Steflone:C> ANEL DO BRAHMA ~~
+PolittorQNT TA VALENDO ORVALHO 00'
+[2025-10-23 09:23:29] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:23:48] [DEBUG] Região usada: X=20, Y=700, W=382, H=250
+[2025-10-23 09:23:49] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:23:49] [OCR] Texto detectado: 'INVOCACAO CHAMA 1!
+
+cuceat Stallone:C> ANEL DO BRAHMA
+
+cuceat Petitto:QNT TA VALENDO ORVALHO DC
+IMORTAL?
+
+cuceat Thirsty: VAG4 VALE 6X
+(EP-WB.-WR-MG.WB)
+
+cuceat Thirsty: VAG4 VALE 6X
+(EP-WB-WR.MG-EA)'
+[2025-10-23 09:23:49] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:23:50] [OCR] Texto detectado: 'INVOCACAO CHAMA |!
+
+“oor, Stallone:C> ANEL DO BRAHMA
+
+‘crops, Petitto:QNT TA VALENDO ORVALHO DC
+(MORTAL?
+
+ovona.” Thirsty: VAGA VALE 6X
+(EP-WB-WRMG-WB)
+
+ovona.’ Thirsty: VAGA VALE 6X
+(EP-WB-WRMG-EA)'
+[2025-10-23 09:23:50] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:23:50] [OCR] Texto detectado: 'INVOCACAO CHAMA It
+
+(EEE Stallone:C> ANEL DO BRAHMA
+
+{SEEN PotiticrNT TA VALENDO ORVALHO DC
+AMORTAL?
+
+Thiety:VAGA VALE 6X ©'
+[2025-10-23 09:23:50] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:23:53] [DEBUG] Região usada: X=20, Y=700, W=382, H=250
+[2025-10-23 09:23:53] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:23:54] [OCR] Texto detectado: 'ciceat Petitto:QNT TA VALENDO ORVALHO DC
+IMORTAL?
+
+ciceat Thirsty: VAGS VALE 6X
+(EP-WB-WR-MiG-WB)
+
+ciceat Thirsty: VAG4 VALE 6X
+(EP-WB-WR-MG-EA)
+
+ciceat JockerOmot_: COMPRO ANEL 7X -6
+INVOCAGAO CHAMA !!'
+[2025-10-23 09:23:54] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:23:54] [OCR] Texto detectado: '‘otona., Petitto:QNT TA VALENDO ORVALHO DC
+(MORTAL?
+
+“oon, Thirsty:VAGA VALE 6X
+(EP-WB-WRMG-WB)
+
+ovona.” Thirsty: VAGA VALE 6X
+(EP-WB-WRMG-EA)
+
+cocoa.’ JockerOmot_; COMPRO ANEL 7X -6
+INVOCACAO CHAMA 1!'
+[2025-10-23 09:23:54] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:23:55] [OCR] Texto detectado: '{EEE PotitloQNT.TA VALENDO ORVALHO DO
+IMORTAL?
+
+( Thisty:VAGA VALE 6X
+{EP-WB-WR-MG-WB) ;
+
+Thirety:VAGA VALE 6X
+{EP-WB-WR-MG-EA)
+
+JockerOmot,; COMPRO ANEL x 4
+INVOCACAO CHAMA It'
+[2025-10-23 09:23:55] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:24:00] [DEBUG] Região usada: X=20, Y=720, W=382, H=250
+[2025-10-23 09:24:00] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:24:01] [OCR] Texto detectado: 'TITAN EAL
+
+ciceat Thirsty: VAGA VALE 6X
+(EP-WB-WR-MG-WB)
+
+ciceat Thirsty: VAGS VALE 6X
+(EP-WB-WR-MG-EA)
+
+ciceat JockerOmot_: COMPRO ANEL 7X -6
+INVOCAGAO CHAMA
+
+ciceat QG|BizuWF:V>[Luvas de Feng Wuhan]'
+[2025-10-23 09:24:01] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-23 09:24:01] [OCR] Texto detectado: 'AVITAL
+“oon, Thirsty:VAGA VALE 6X
+(EP-WE-WRMGWB)
+
+ovona.” Thirsty: VAGA VALE 6X
+(EP-WB-WRMGEA)
+
+rosa, JockerOmot_: COMPRO ANEL 7X 6
+INVOCAGAO CHAMA !!
+
+svopa” QGIBiZuWF:V>[Luvas de Feng Wuhen]'
+[2025-10-23 09:24:01] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-23 09:24:01] [OCR] Texto detectado: '(SHINEE Thirety:VAGA VALE 6X
+(EP-NB-WR-MIGINB)
+
+{lam Thiaty:VAGA VALE 6X _
+EPNOIRMOEN
+
+(EEE JockerOmot_; COMPRO ANEL 7X8
+INVOCAGKO CHAMA It
+
+(MEE) QGG/BLZUIVF:V>[Luvas de Feng Wiben]'
+[2025-10-23 09:24:01] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-23 09:25:29] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-23 09:25:29] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-23 09:25:29] [OCR] Texto detectado: '(35] Donzeta Aranha Mortal ~'
+[2025-10-23 09:25:29] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-24 17:29:59] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:30:01] [OCR] Pergunta detectada: 'confiaveis, Lou acabou de adquinir
+
+[Molde: Calgas do Subm.da Escur.].
+
+(Gtoeat) ~Ruiiva:LIVE ON VIDAS
+https://www. twitch. tv/ruiivacarioca cupom:RUIIVA’
+(Gloeat) LYNUX: VENDO HORROR 2 SLOTS 50K!
+ACEITO ROLO [Machado Horror de Sangue]
+(GiB) yWay:V>20 DEX [Espinhos de Rosa]'
+[2025-10-24 17:30:01] [INFO] AntiBot Não detectado!
+[2025-10-24 17:30:37] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 17:30:38] [OCR] Pergunta detectada: 'FAVE ROLY PRION PRU US OGIue)
+(Glosat) Fischl:Vendo aniquilador 2-3 dusk
+[Arena de Guan Yuj Digite !fila para entrar
+na fila PvP.
+
+(een) FakkerCryz:VAGAS DG 59 VINHO'
+[2025-10-24 17:30:38] [INFO] AntiBot Não detectado!
+[2025-10-24 17:30:51] [SYSTEM] Iniciando bot...
+[2025-10-24 17:31:01] [INFO] Buffar (8)
+[2025-10-24 17:31:06] Rodada 1 - Procurando mob...
+[2025-10-24 17:31:06] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:31:07] [OCR] Pergunta detectada: 'a BE) NEN NS
+
+[CompTon] Lazari
+
+At) Oakley:KKKKKKKKKKKKKKKKKKKK
+KiniT0:V>[ Arco Unicémio] pm
+
+) [WB]Gustavo:COMPRO RUGIDO DO
+
+TIGRE GOD ay
+
+(Hosa) SureWB
+‘KKKKKKKKKKKKKKKKKKKKKKKKK'
+[2025-10-24 17:31:07] [INFO] AntiBot Não detectado!
+[2025-10-24 17:31:07] [antBot] '-1'
+[2025-10-24 17:31:07] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-24 17:31:07] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:31:08] [OCR] Texto detectado: ''
+[2025-10-24 17:31:08] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:31:08] [OCR] Texto detectado: ''
+[2025-10-24 17:31:08] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:31:08] [OCR] Texto detectado: ''
+[2025-10-24 17:31:08] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:31:08] [INFO] Procurando mob (TAB)
+[2025-10-24 17:31:08] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:31:11] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:31:12] [OCR] Pergunta detectada: '(ATP PY Lee
+Oakley:KKKKKKKKKKKKKKKKKKKK
+KiriT0:V>[xArco Unicémio] pm
+
+joel) [WB]Gustavo:COMPRO RUGIDO DO
+
+TIGRE GOD ay
+
+(Stoeat) SureWB
+KKKKKKKKKKKKKKKKKKKKKKKKK.
+(GibeAD) Delay: VAGAS [Moeda Nam. 6 ~ DG 69]'
+[2025-10-24 17:31:12] [INFO] AntiBot Não detectado!
+[2025-10-24 17:31:12] [antBot] '-1'
+[2025-10-24 17:31:12] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-24 17:31:12] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:31:12] [OCR] Texto detectado: '[35] Soldado Formiga Assassing'
+[2025-10-24 17:31:12] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:31:12] [OCR] Texto detectado: ''
+[2025-10-24 17:31:12] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:31:13] [OCR] Texto detectado: ''
+[2025-10-24 17:31:13] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:31:13] [INFO] Procurando mob (TAB)
+[2025-10-24 17:31:13] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:31:16] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:31:16] [OCR] Pergunta detectada: 'hh acters Dd Sn ett ot and
+
+TIGRE GOD Sy
+
+(Gtoeat) SureWB
+
+(Gloeal) Delay:VAGAS [Moeda Nam. 6 ~ DG 63]
+({oeal) SureWB:BURRO DO INFERNO
+
+(lost) Baldo:SAI DA ROTA PELO AMOR DE
+DEUSSSSSSSSSSSSSSS'
+[2025-10-24 17:31:16] [INFO] AntiBot Não detectado!
+[2025-10-24 17:31:16] [antBot] '-1'
+[2025-10-24 17:31:16] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-24 17:31:16] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:31:17] [OCR] Texto detectado: '[35] Soldado Formiga Assassing'
+[2025-10-24 17:31:17] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:31:17] [OCR] Texto detectado: ''
+[2025-10-24 17:31:17] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:31:17] [OCR] Texto detectado: ''
+[2025-10-24 17:31:17] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:31:17] [INFO] Procurando mob (TAB)
+[2025-10-24 17:31:17] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:31:20] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:31:21] [OCR] Pergunta detectada: 'SS LYE OUSIU TIE NS TIL LN
+
+TIGRE GOD PM»
+
+(Gtoeat) SureWB
+‘KKKKKKKKKKKKKKKKKKKKKKKKK
+
+(GiseA) Delay: VAGAS [Moeda Nam. 6 - DG 69]
+(Gioeat) SureWB:BURRO DO INFERNO
+
+(Gtosat) Baldo:SAl DA ROTA PELO AMOR DE
+DEUSSSSSSSSSSSSSSS'
+[2025-10-24 17:31:21] [INFO] AntiBot Não detectado!
+[2025-10-24 17:31:21] [antBot] '-1'
+[2025-10-24 17:31:21] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-24 17:31:21] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:31:21] [OCR] Texto detectado: '[35] Ogro Primordial =~'
+[2025-10-24 17:31:21] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:31:22] [OCR] Texto detectado: '[35] Ogre Primordial'
+[2025-10-24 17:31:22] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:31:22] [OCR] Texto detectado: ''
+[2025-10-24 17:31:22] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:31:22] [INFO] Procurando mob (TAB)
+[2025-10-24 17:31:22] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:31:25] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:31:26] [OCR] Pergunta detectada: '(Gtoeat) SureWB:BURRO DO INFERNO
+
+(GloeAt) Baldo:SAI DA ROTA PELO AMOR DE
+DEUSSSSSSSSSSSSSSS
+
+(GiseA) SureWB:BALD0000000000000 JAJ
+CHEGO Al
+
+(Gtosat) Kriza~EP:KKK
+
+(Gtosat) LYNUX: VENDO HORROR 2 SLOTS 50K!
+
+ACEITO ROLO [Machado Horror de Sangue]'
+[2025-10-24 17:31:26] [INFO] AntiBot Não detectado!
+[2025-10-24 17:31:26] [antBot] '-1'
+[2025-10-24 17:31:26] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-24 17:31:26] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:31:26] [OCR] Texto detectado: '[35] Ogro Primordial =~'
+[2025-10-24 17:31:26] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:31:26] [OCR] Texto detectado: '[35] Ogre Primordial'
+[2025-10-24 17:31:26] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:31:26] [OCR] Texto detectado: ''
+[2025-10-24 17:31:26] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:31:27] [INFO] Procurando mob (TAB)
+[2025-10-24 17:31:27] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:31:30] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:31:31] [OCR] Pergunta detectada: 'CHEGO Al
+
+(Gtoeat) Kriza~EP:KKK
+
+(Gloeat) LYNUX: VENDO HORROR 2 SLOTS 50K!
+ACEITO ROLO [Machado Horror de Sangue]
+(GtoeAt) Oakley:o Bart thm nao perdoa, ISSO QE
+REPORTER
+
+[Arena de Guan Yul Digite !fila para entrar
+na fila PvP.'
+[2025-10-24 17:31:31] [INFO] AntiBot Não detectado!
+[2025-10-24 17:31:31] [antBot] '-1'
+[2025-10-24 17:31:31] [DEBUG] Região usada: X=890, Y=90, W=190, H=20
+[2025-10-24 17:31:31] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:31:32] [OCR] Texto detectado: '(35] Donzeta Aranha Mortal ~'
+[2025-10-24 17:31:32] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-24 17:31:32] [INFO] Mob com hp continuar a atacar!
+[2025-10-24 17:31:32] [INFO] Atacando mob...
+[2025-10-24 17:31:32] [INFO] Ataque disparado (1)
+[2025-10-24 17:31:38] [INFO] Ataque disparado (1)
+[2025-10-24 17:36:52] [DEBUG] Região usada: X=890, Y=90, W=190, H=120
+[2025-10-24 17:36:52] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:36:53] [OCR] Texto detectado: ''
+[2025-10-24 17:36:53] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:36:53] [OCR] Texto detectado: ''
+[2025-10-24 17:36:53] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:36:54] [OCR] Texto detectado: ''
+[2025-10-24 17:36:54] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:37:00] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 17:37:00] [OCR] Pergunta detectada: 'a PPS ES Ne PU) es ie pales eae
+na fila PvP.
+
+(Gtosat) SHOOOOT|WR:BORA GM NICK BRANC(
+OBRIGATORIO APARTIR DO NV DQ'
+[2025-10-24 17:37:00] [INFO] AntiBot Não detectado!
+[2025-10-24 17:37:17] [SYSTEM] Iniciando bot...
+[2025-10-24 17:37:27] [INFO] Buffar (8)
+[2025-10-24 17:37:32] Rodada 1 - Procurando mob...
+[2025-10-24 17:37:32] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:37:34] [OCR] Pergunta detectada: 'a Le OE NL IN NN
+[CompTon] Lazari
+
+(Gtosat) SHOOOOT|WR:BORA GM NICK BRANC(
+OBRIGATORIO APARTIR DO NV 40+,
+
+(Sosa) Tyrant FROST 8X - VAGA WB
+
+(Gloeat) .Fiuzera:DSYRE RECRUTA 7X + PARA
+COMPETITIVO GVG/TWIEVENTOS TS3
+OBRIGATORIO!'
+[2025-10-24 17:37:34] [INFO] AntiBot Não detectado!
+[2025-10-24 17:37:34] [antBot] '-1'
+[2025-10-24 17:37:34] [DEBUG] Região usada: X=890, Y=90, W=190, H=120
+[2025-10-24 17:37:34] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:37:34] [OCR] Texto detectado: ''
+[2025-10-24 17:37:34] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:37:34] [OCR] Texto detectado: ''
+[2025-10-24 17:37:34] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:37:35] [OCR] Texto detectado: ''
+[2025-10-24 17:37:35] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:37:35] [INFO] Procurando mob (TAB)
+[2025-10-24 17:37:35] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:37:38] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:37:38] [OCR] Pergunta detectada: 'vendo
+
+(Gleeat) WBICARLAO:V>>>
+
+[Machado Horror de Sangue]
+
+(Gtosat) LYNUX: VENDO HORROR 2 SLOTS 50K!
+ACEITO ROLO [Machado Horror de Sangue]
+(Gtosat) ZIka: VENDO
+
+[Pedra Vermelha Ardente Nv.8}'
+[2025-10-24 17:37:38] [INFO] AntiBot Não detectado!
+[2025-10-24 17:37:38] [antBot] '-1'
+[2025-10-24 17:37:38] [DEBUG] Região usada: X=890, Y=90, W=190, H=120
+[2025-10-24 17:37:38] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:37:39] [OCR] Texto detectado: '35] Soldado Formiga Assassine
+[ | Act70% Esq?'
+[2025-10-24 17:37:39] [DEBUG] Meio termo - Salvo D:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 17:37:39] [OCR] Texto detectado: '35] Soldade Formiga Assassin
+[Madera] Act?0% Esq2%'
+[2025-10-24 17:37:39] [DEBUG] Verde escuro - Salvo D:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 17:37:39] [OCR] Texto detectado: '‘Saidado Formipa Asseseit
+(Madeira) Act7ON Esq2%'
+[2025-10-24 17:37:39] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 17:37:40] [INFO] Procurando mob (TAB)
+[2025-10-24 17:37:40] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 17:37:43] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 17:37:43] [OCR] Pergunta detectada: 'DR NIGUTGY PIU US OGiue)
+
+(@ioeat) LYNUX: VENDO HORROR 2 SLOTS 50K!
+ACEITO ROLO [Machado Horror de Sangue]
+(cea) ZIka: VENDO
+
+[Pedra Vermelha Ardente Nv.8]
+WBICARLAO:V>>>[Anel de Lin Yun]
+(@loeat) SHOOOOTIWR:BORA GM NICK BRANC(
+OBRIGATORIO APARTIR DO NV DD'
+[2025-10-24 17:37:43] [INFO] AntiBot Não detectado!
+[2025-10-24 17:37:43] [antBot] '-1'
+[2025-10-24 17:37:43] [DEBUG] Região usada: X=890, Y=90, W=190, H=120
+[2025-10-24 17:37:43] [DEBUG] Branco - Salvo D:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:37:44] [OCR] Texto detectado: '[35] Oonzela Aranha Mortal ~
+[| Act70s Esa2a,'
+[2025-10-24 17:37:44] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-24 17:37:44] [INFO] Mob com hp continuar a atacar!
+[2025-10-24 17:37:44] [INFO] Atacando mob...
+[2025-10-24 17:37:44] [INFO] Ataque disparado (1)
+[2025-10-24 17:38:52] [DEBUG] Região usada: X=890, Y=90, W=190, H=120
+[2025-10-24 17:38:52] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 17:38:53] [OCR] Texto detectado: '[35] Oonzela Aranha Mortal ~
+[| Act70s Esa2a,'
+[2025-10-24 17:38:53] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-24 17:40:31] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 17:40:31] [OCR] Pergunta detectada: '[TheChosen] Astro[RJ]~ Matou [ArtOfWar
+Skol
+
+(Gtosat) LOJADOAMOR:VENDO
+
+[Espelho Dourado Fantasma]'
+[2025-10-24 17:40:31] [INFO] AntiBot Não detectado!
+[2025-10-24 17:55:40] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 17:55:40] [OCR] Pergunta detectada: 'Se) uy Ve LN
+
+[pAnel da Estrela Cadente]
+
+(Gieat) PedoJLobo: VENDO
+
+[#cscs¢Anel Partidor de Céu] OFERTAS.
+(@{oeai) DuarteXXX:C> Pemeira dusk 8x link @'
+[2025-10-24 17:55:40] [INFO] AntiBot Não detectado!
+[2025-10-24 18:09:06] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:09:06] [OCR] Pergunta detectada: 'a LP ea ORE VI | EO)
+[JP]Disorder
+
+(@toBat) yLiaoJian:Troco panda imperial em mamut
+pm
+
+Deneb:V>[Pedra Amarela Nv.8)3.5KK PM'
+[2025-10-24 18:09:06] [INFO] AntiBot Não detectado!
+[2025-10-24 18:09:21] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:09:21] [OCR] Pergunta detectada: 'MVE MA LN
+
+(Giosat) TRN:compro arma 60 magica pago 600k
+cuida
+
+(2359) [CompTon] BURRO_DO_INFERNO Matou'
+[2025-10-24 18:09:21] [INFO] AntiBot Não detectado!
+[2025-10-24 18:09:32] [SYSTEM] Iniciando bot...
+[2025-10-24 18:09:42] [INFO] Buffar (8)
+[2025-10-24 18:09:47] Rodada 1 - Procurando mob...
+[2025-10-24 18:09:47] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:09:49] [OCR] Pergunta detectada: 'FAV AOA TVA WIS VALE OA
+
+al) 3Pemas:VAGA MG VALE 6X GG
+AquileS:VENDO LEAO DOURADO E
+[Lobo das Profundezas]'
+[2025-10-24 18:09:49] [INFO] AntiBot Não detectado!
+[2025-10-24 18:09:49] [antBot] '-1'
+[2025-10-24 18:09:49] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:09:49] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:09:49] [OCR] Texto detectado: '35] Soldado Formiga Assassine
+[ | Act70% Esq?'
+[2025-10-24 18:09:49] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 18:09:50] [OCR] Texto detectado: '35] Soldade Formiga Assassin
+[Madera] Act?0% Esq2%'
+[2025-10-24 18:09:50] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 18:09:50] [OCR] Texto detectado: ''
+[2025-10-24 18:09:50] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 18:09:50] [INFO] Procurando mob (TAB)
+[2025-10-24 18:09:50] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 18:09:53] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:09:54] [OCR] Pergunta detectada: 'eee, AUIS. VEN LOA UU
+[Lobo das Profundezas]
+
+al) PurisTa:V>[Beleza Sem Forma]
+(oeat) Malu:V>>17KK
+
+[Machado Horror de Sangue]'
+[2025-10-24 18:09:54] [INFO] AntiBot Não detectado!
+[2025-10-24 18:09:54] [antBot] '-1'
+[2025-10-24 18:09:54] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:09:54] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:09:54] [OCR] Texto detectado: '[35] Oonzela Aranha Mortal ~
+[| Act70s Esa2a,'
+[2025-10-24 18:09:54] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-24 18:09:54] [INFO] Mob com hp continuar a atacar!
+[2025-10-24 18:09:54] [INFO] Atacando mob...
+[2025-10-24 18:09:54] [INFO] Ataque disparado (1)
+[2025-10-24 18:10:00] [INFO] Ataque disparado (1)
+[2025-10-24 18:11:26] [SYSTEM] Iniciando bot...
+[2025-10-24 18:11:36] [INFO] Buffar (8)
+[2025-10-24 18:11:41] Rodada 1 - Procurando mob...
+[2025-10-24 18:11:41] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:11:42] [OCR] Pergunta detectada: 'ial PrUruan }
+(Gtoeat) Dindin:V>[*Machado Horror de Sangue]
+47KK APENAS
+
+(Giosat) Malu:V>>17KK
+
+[Machado Horror de Sangue]'
+[2025-10-24 18:11:42] [INFO] AntiBot Não detectado!
+[2025-10-24 18:11:42] [antBot] '-1'
+[2025-10-24 18:11:42] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:11:42] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:11:42] [OCR] Texto detectado: ''
+[2025-10-24 18:11:42] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 18:11:42] [OCR] Texto detectado: ''
+[2025-10-24 18:11:42] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 18:11:42] [OCR] Texto detectado: ''
+[2025-10-24 18:11:42] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 18:11:42] [INFO] Procurando mob (TAB)
+[2025-10-24 18:11:42] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 18:11:45] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:11:46] [OCR] Pergunta detectada: 'Pah Se ted ed cet "gee |
+(Stosat) WB|CARLAO:V>>[xAnel de Lin Yun]
+(Stoeat) Luizada:[Metamorfose] TROCO MEU
+PARCEIRO VEM COM'
+[2025-10-24 18:11:46] [INFO] AntiBot Não detectado!
+[2025-10-24 18:11:46] [antBot] '-1'
+[2025-10-24 18:11:46] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:11:46] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:11:46] [OCR] Texto detectado: '35] Soldado Formiga Assassine
+[ | Act70% Esq?'
+[2025-10-24 18:11:46] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 18:11:46] [OCR] Texto detectado: '35] Soldade Formiga Assassin
+[Madera] Act?0% Esq2%'
+[2025-10-24 18:11:46] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 18:11:47] [OCR] Texto detectado: ''
+[2025-10-24 18:11:47] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 18:11:47] [INFO] Procurando mob (TAB)
+[2025-10-24 18:11:47] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 18:11:50] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:11:50] [OCR] Pergunta detectada: 'Pah Se ted ed cet "gee |
+(Stosat) WB|CARLAO:V>>[xAnel de Lin Yun]
+(Stoeat) Luizada:[Metamorfose] TROCO MEU
+PARCEIRO VEM COM'
+[2025-10-24 18:11:50] [INFO] AntiBot Não detectado!
+[2025-10-24 18:11:50] [antBot] '-1'
+[2025-10-24 18:11:50] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:11:50] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:11:51] [OCR] Texto detectado: '35] Soldado Formiga Assassine
+[ | Act70% Esq?'
+[2025-10-24 18:11:51] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 18:11:51] [OCR] Texto detectado: '35] Soldade Formiga Assassin
+[Madera] Act?0% Esq2%'
+[2025-10-24 18:11:51] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 18:11:51] [OCR] Texto detectado: ''
+[2025-10-24 18:11:51] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 18:11:51] [INFO] Procurando mob (TAB)
+[2025-10-24 18:11:51] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 18:11:54] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:11:55] [OCR] Pergunta detectada: 'FARVEINY VEN WUE
+(issn) WBICARLAO:V>>
+[Manoplas da Lua Rubra]
+(Giceat) WBICARLAO:V>>
+[Machado Horror de Sangue]'
+[2025-10-24 18:11:55] [INFO] AntiBot Não detectado!
+[2025-10-24 18:11:55] [antBot] '-1'
+[2025-10-24 18:11:55] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:11:55] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:11:55] [OCR] Texto detectado: '[35] Oonzela Aranha Mortal ~
+[| Act70s Esa2a,'
+[2025-10-24 18:11:55] [INFO] MOB 'aranha' ENCONTRADO!
+[2025-10-24 18:11:55] [INFO] Mob com hp continuar a atacar!
+[2025-10-24 18:11:55] [INFO] Atacando mob...
+[2025-10-24 18:11:55] [INFO] Ataque disparado (1)
+[2025-10-24 18:12:52] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 18:12:52] [OCR] Pergunta detectada: '(Gioeat) Dindin:V>[Coliséo das Sombras]
+
+ai) PurisTa:V>[Beleza Sem Forma]
+
+(Gtosat) KingWrALGUEM PRECISANDO DE DG 1
+- CAVERNA DE FOGO?
+
+(Gtosat) WB|CARLAO:V>>
+
+[Machado Horror de Sangue]
+
+(Gtosat) WB|CARLAO:V>>
+
+TxManoplas da Lua Rubral'
+[2025-10-24 18:12:52] [INFO] AntiBot Não detectado!
+[2025-10-24 18:13:00] [SYSTEM] Iniciando bot...
+[2025-10-24 18:13:10] [INFO] Buffar (8)
+[2025-10-24 18:13:15] Rodada 1 - Procurando mob...
+[2025-10-24 18:13:15] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 18:13:17] [OCR] Pergunta detectada: 'DMT. LEWES WI opie)
+(ioeat) Dindin:V>7KK[Colisfio das Sombras]
+(Giosat) Malu:V>>17KK
+
+[Machado Horror de Sangue]
+
+‘Argon Obteve a moeda da DG 59.
+
+(GBB [Arena de Guan Yu Digite fila para entra
+na fila PvP.
+
+(oss) AFRODITE|||:T>[Asa de Pena de Fénix]
+EM VOO DE WE/WB PM GG'
+[2025-10-24 18:13:17] [INFO] AntiBot Não detectado!
+[2025-10-24 18:13:17] [antBot] '-1'
+[2025-10-24 18:13:17] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=120
+[2025-10-24 18:13:17] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:13:17] [OCR] Texto detectado: 'Argon Outes2 ai'
+[2025-10-24 18:13:17] [DEBUG] Meio termo - Salvo d:\testefelipe\bot_pw1-3\debug_meio_termo.png
+[2025-10-24 18:13:17] [OCR] Texto detectado: 'Argon Obteve ain'
+[2025-10-24 18:13:17] [DEBUG] Verde escuro - Salvo d:\testefelipe\bot_pw1-3\debug_verde_escuro.png
+[2025-10-24 18:13:17] [OCR] Texto detectado: ''
+[2025-10-24 18:13:17] [INFO] MOB NÃO ENCONTRADO!
+[2025-10-24 18:13:18] [INFO] Procurando mob (TAB)
+[2025-10-24 18:13:18] [INFO] Mob errado, tentando de novo em 3s...
+[2025-10-24 18:13:21] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 18:13:47] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=150
+[2025-10-24 18:13:47] [OCR] Pergunta detectada: 'Documentos
+WY Downloads
+
+I Imagens
+
+D Misicas
+
+BD Objetos 3D'
+[2025-10-24 18:13:47] [INFO] AntiBot Não detectado!
+[2025-10-24 18:22:51] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 18:22:52] [OCR] Pergunta detectada: 'DVN
+
+(2355 [CompTon] BURRO_DO_INFERNO Matou
+[CompTon] Lazari
+
+PAKURA Obteve a moeda’da DG 79.
+Regen Kjord avisa: De acordo com fontes
+confiaveis, Polemico acabou de adquirir
+
+[Bat de Coragao Puro).
+
+(Stoeat) Luizada:VENDO CUB ::: PM BEBE'
+[2025-10-24 18:22:52] [INFO] AntiBot Não detectado!
+[2025-10-24 18:22:57] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=350
+[2025-10-24 18:22:58] [OCR] Pergunta detectada: 'SSS PS PO DUNN NT EN Wie
+[CompTon] Lazari
+
+PAKURA Obteve a moeda da DG 79.
+Regen Kjord avisa: De acordo com fontes
+confiaveis, Polemico acabou de adquirir
+
+[Bat de Coragao Puro).
+
+(Stoeat) Luizada:VENDO CUB ::: PM BEBE
+(stosat) FlechalmortaL:QUE NIVEL PODE CASAF'
+[2025-10-24 18:22:58] [INFO] AntiBot Não detectado!
+[2025-10-24 18:23:17] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=20
+[2025-10-24 18:23:17] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:23:17] [OCR] Texto detectado: '[35] Soldado Formiga Assassing'
+[2025-10-24 18:23:17] [INFO] MOB '' ENCONTRADO!
+[2025-10-24 18:23:20] [DEBUG] Região AntiBot usada: X=20, Y=720, W=382, H=250
+[2025-10-24 18:23:21] [OCR] Pergunta detectada: 'MAING GUS Olea 6 Paid Ur CUI Fouled
+Malignal
+
+(eon) a)
+
+aL
+ACEITO ROLO [Machado Horror de Sangue]
+[Arena de Guan Yu] Digite !fila para entrar'
+[2025-10-24 18:23:21] [INFO] AntiBot Não detectado!
+[2025-10-24 18:23:40] [DEBUG] Região AntiBot usada: X=20, Y=720, W=392, H=250
+[2025-10-24 18:23:41] [OCR] Pergunta detectada: '=) [Arena de Guan Yu] Digite Ifila para entrar
+na fila PvP.
+
+(Stosat) Tysunami:mingal on ?
+
+DGzim:VENDO 7KK[Gi6ria de Diabélica]
+(Gtoeat) Luizada:VENDO CUB ::: PM BEBE
+KyndotA: V> [Gi6ria de Diabdlica] 6,8kk
+(Gtosat) LYNUX: VENDO HORROR 2 SLOTS 50KK
+ACEITO ROLO [Machado Horror de Sangue]'
+[2025-10-24 18:23:41] [INFO] AntiBot Não detectado!
+[2025-10-24 18:23:50] [DEBUG] Região AntiBot usada: X=20, Y=720, W=392, H=250
+[2025-10-24 18:23:51] [OCR] Pergunta detectada: '(Gtosat) KyndotA: V> [Giéria de Diabdlica] 6,8kk
+(Stosat) LYNUX: VENDO HORROR 2 SLOTS 50KK
+ACEITO ROLO [Machado Horror de Sangue]
+(@losat) Soryane:vendo montaria 11.0
+
+[Panda Imperial do Vento]
+
+(Gtosat) _1999_:FRUTO SELVAGEM , QUAL
+MELHOR MOB???'
+[2025-10-24 18:23:51] [INFO] AntiBot Não detectado!
+[2025-10-24 18:24:05] [DEBUG] Região AntiBot usada: X=20, Y=720, W=392, H=250
+[2025-10-24 18:24:06] [OCR] Pergunta detectada: 'Se) WON I oe
+
+[Eimo do Coragao de Leda}
+(@{0eat) Bordinha~:Vendo PM PREGO
+[Totem Fantasma]
+
+(Bost) yWay:V>15KK
+
+[Machado Horror de Sangue]
+
+(@loeat) WF_SAGA:V>
+
+[#ctxColar do Osso Sagrado]
+
+(SleBm) 420:VAGA EA OU MG VALE 6X'
+[2025-10-24 18:24:06] [INFO] AntiBot Não detectado!
+[2025-10-24 18:24:07] [DEBUG] Região usada verificar_mob3: X=890, Y=90, W=190, H=20
+[2025-10-24 18:24:07] [DEBUG] Branco - Salvo d:\testefelipe\bot_pw1-3\debug_branco.png
+[2025-10-24 18:24:08] [OCR] Texto detectado: '[35] Soldado Formiga Assassing'
+[2025-10-24 18:24:08] [INFO] MOB '' ENCONTRADO!

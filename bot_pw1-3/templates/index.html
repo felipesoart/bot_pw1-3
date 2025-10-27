@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel do Bot</title>
+  <style>
+    body { font-family: Consolas, monospace; background: #111; color: #0f0; text-align: center; }
+    h1 { color: #00ffaa; }
+    input, button {
+      padding: 10px; margin: 5px; border: none; border-radius: 5px;
+      background: #333; color: #fff;
+    }
+    button:hover { background: #555; cursor: pointer; }
+    #console {
+      width: 80%; height: 150px; margin: 20px auto;
+      background: #000; color: #0f0;
+      overflow-y: auto; border: 2px solid #444;
+      text-align: left; padding: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎮 Painel do Bot</h1>
+  <form id="botForm">
+    <input type="number" id="repeat_count" name="repeat_count" placeholder="Quantas vezes?" required>
+    <input type="text" id="nome_mob" name="nome_mob" placeholder="Nome do mob" required>
+    <button type="submit">Iniciar</button>
+    <button type="button" onclick="stopBot()">Parar</button>
+  </form>
+
+  <div id="console"></div>
+
+<form id="botForm">
+
+  <label>Região (X, Y, Largura, Altura):</label><br>
+  <input type="number" id="region_x" name="region_x" value="850" style="width:80px">
+  <input type="number" id="region_y" name="region_y" value="100" style="width:80px">
+  <input type="number" id="region_w" name="region_w" value="190" style="width:80px">
+  <input type="number" id="region_h" name="region_h" value="20" style="width:80px"><br>
+
+  <button type="button" onclick="testPrintMob()">🧪 Teste Print Mob</button>
+</form>
+
+<div id="testResult" style="margin-top:20px;">
+  <h3>🧩 Resultado do Teste</h3>
+  <img id="mobPreview" src="" alt="Preview do Mob" style="max-width:500px; border:2px solid #333; display:none;">
+</div>
+
+
+<hr>
+<h3>🤖 Teste AntiBot</h3>
+<label>Região (X, Y, Largura, Altura):</label><br>
+<input type="number" id="region_ab_x" value="20" style="width:80px">
+<input type="number" id="region_ab_y" value="720" style="width:80px">
+<input type="number" id="region_ab_w" value="382" style="width:80px">
+<input type="number" id="region_ab_h" value="250" style="width:80px"><br>
+<button type="button" onclick="testAntiBot()">🧪 Teste AntiBot</button>
+
+<div id="antibotResult" style="margin-top:20px;">
+  <h3>🧩 Resultado do AntiBot</h3>
+  <img id="antibotPreview" src="" alt="Preview do AntiBot" style="max-width:500px; border:2px solid #333; display:none;">
+</div>
+
+
+  <script>
+    const form = document.getElementById("botForm");
+    const consoleDiv = document.getElementById("console");
+    let source = null;
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const formData = {
+    repeat_count: document.getElementById("repeat_count").value,
+    nome_mob: document.getElementById("nome_mob").value,
+    region: [
+      document.getElementById("region_x").value,
+      document.getElementById("region_y").value,
+      document.getElementById("region_w").value,
+      document.getElementById("region_h").value
+    ]
+  };
+
+  const res = await fetch("/start", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(formData)
+  });
+
+  const data = await res.json();
+  appendLog(data.status);
+  startStream();
+});
+
+    async function stopBot() {
+      if (source) source.close();
+      const res = await fetch("/stop", { method: "POST" });
+      const data = await res.json();
+      appendLog(data.status);
+    }
+
+    function appendLog(msg) {
+      consoleDiv.innerText += msg + "\n";
+      consoleDiv.scrollTop = consoleDiv.scrollHeight;
+    }
+
+    function startStream() {
+      if (source) source.close();
+      source = new EventSource("/stream");
+      source.onmessage = (e) => {
+        appendLog(e.data);
+      };
+      source.onerror = () => {
+        appendLog("[ERRO] Stream encerrado.");
+        source.close();
+      };
+    }
+
+    // Pressionar ESC para parar
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") stopBot();
+    });
+
+    async function testPrintMob() {
+  const nome_mob = document.getElementById("nome_mob").value;
+  const x = document.getElementById("region_x").value;
+  const y = document.getElementById("region_y").value;
+  const w = document.getElementById("region_w").value;
+  const h = document.getElementById("region_h").value;
+
+  appendLog("[TESTE] Capturando imagem do mob...");
+
+  const res = await fetch("/test_mob", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ nome_mob, region: [x, y, w, h] })
+  });
+
+  const data = await res.json();
+  appendLog(data.log);
+
+  if (data.image) {
+    const img = document.getElementById("mobPreview");
+    img.src = "data:image/png;base64," + data.image;
+    img.style.display = "block";
+  }
+}
+
+// Carrega a última região salva
+window.addEventListener("load", async () => {
+  const res = await fetch("/get_region");
+  const data = await res.json();
+  if (data.region) {
+    const [x, y, w, h] = data.region;
+    document.getElementById("region_x").value = x;
+    document.getElementById("region_y").value = y;
+    document.getElementById("region_w").value = w;
+    document.getElementById("region_h").value = h;
+    appendLog(`[INFO] Região padrão carregada: ${x},${y},${w},${h}`);
+  }
+});
+
+// Carrega a última região salva do AntiBot
+window.addEventListener("load", async () => {
+  const res = await fetch("/get_antibot_region");
+  const data = await res.json();
+  if (data.region) {
+    const [x, y, w, h] = data.region;
+    document.getElementById("region_ab_x").value = x;
+    document.getElementById("region_ab_y").value = y;
+    document.getElementById("region_ab_w").value = w;
+    document.getElementById("region_ab_h").value = h;
+    appendLog(`[INFO] Região AntiBot carregada: ${x},${y},${w},${h}`);
+  }
+});
+
+
+async function testAntiBot() {
+  const x = document.getElementById("region_ab_x").value;
+  const y = document.getElementById("region_ab_y").value;
+  const w = document.getElementById("region_ab_w").value;
+  const h = document.getElementById("region_ab_h").value;
+
+  appendLog("[TESTE] Capturando imagem do AntiBot...");
+
+  const res = await fetch("/test_antibot", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ region: [x, y, w, h] })
+  });
+
+  const data = await res.json();
+  appendLog(data.log);
+
+  if (data.image) {
+    const img = document.getElementById("antibotPreview");
+    img.src = "data:image/png;base64," + data.image;
+    img.style.display = "block";
+  }
+}
+
+  </script>
+</body>
+</html>
