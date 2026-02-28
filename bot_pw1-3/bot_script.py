@@ -162,29 +162,34 @@ def responder_antibot(region=None):
     log(f"[OCR] Pergunta detectada: '{texto}'")
 
     nome_esperado = "AntiBot"
+    jaRespondeu = "Obrigado"
 
-    if nome_esperado.lower() in texto.lower():
-        log("[INFO] AntiBot detectado!")
-        pos_interrogacao = texto.find('?')
-
-        if pos_interrogacao != -1:
-            inicio = max(0, pos_interrogacao - 9)
-            conta = texto[inicio:pos_interrogacao]
-            conta_sem_espaco = conta.replace(' ', '')
-            log(f"[INFO] Trecho da conta (sem espaços): '{conta_sem_espaco}'")
-
-            expressao = re.findall(r'\d+|\+', conta_sem_espaco)
-            log(f"[DEBUG] Expressão filtrada: {expressao}")
-
-            resultado = sum(int(x) for x in expressao if x.isdigit())
-            log(f"[INFO] Resposta do AntiBot: {resultado}")
-            return resultado
-        else:
-            log("[WARN] Não encontrou '?' no texto.")
-            return -1
-    else:
-        log("[INFO] AntiBot Não detectado!")
+    if  jaRespondeu.lower() in texto.lower():
+        log("[INFO] AntiBot Respondido!")
         return -1
+    else:
+        if nome_esperado.lower() in texto.lower():
+            log("[INFO] AntiBot detectado!")
+            pos_interrogacao = texto.find('?')
+
+            if pos_interrogacao != -1:
+                inicio = max(0, pos_interrogacao - 9)
+                conta = texto[inicio:pos_interrogacao]
+                conta_sem_espaco = conta.replace(' ', '')
+                log(f"[INFO] Trecho da conta (sem espaços): '{conta_sem_espaco}'")
+
+                expressao = re.findall(r'\d+|\+', conta_sem_espaco)
+                log(f"[DEBUG] Expressão filtrada: {expressao}")
+
+                resultado = sum(int(x) for x in expressao if x.isdigit())
+                log(f"[INFO] Resposta do AntiBot: {resultado}")
+                return resultado
+            else:
+                log("[WARN] Não encontrou '?' no texto.")
+                return -1
+        else:
+            log("[INFO] AntiBot Não detectado!")
+            return -1
 
 
 
@@ -272,3 +277,6 @@ if __name__ == "__main__":
     log("[SYSTEM] Execução finalizada.")
 
     listener.stop()
+
+
+# https://github.com/UB-Mannheim/tesseract/wiki
